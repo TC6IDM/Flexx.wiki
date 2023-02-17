@@ -5,6 +5,6 @@ How to use Flexx!
 
 Key Features:
 * Personalized workouts tailored to specific muscle groups
-* Pool of different workout routines
+* Exercise tracker
 * Calorie intake log/tracker
 * Progress tracking
