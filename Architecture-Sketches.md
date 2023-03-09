@@ -1,4 +1,4 @@
 Architecture sketches for Flexx
 
 
-[Architecture Sketches.pdf](https://github.com/TC6IDM/Flexx/files/10762898/Architecture.Sketches.pdf)
+[Architecture Sketches_revised.pdf](https://github.com/TC6IDM/Flexx/files/10933080/Architecture.Sketches_revised.pdf)
