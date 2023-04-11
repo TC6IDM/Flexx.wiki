@@ -1,4 +1,5 @@
 Architecture sketches for Flexx
 
+Revised for iteration 3:
 
-[ArchitectureSketches__revised.pdf](https://github.com/TC6IDM/Flexx/files/10938588/ArchitectureSketches__revised.pdf)
+[revisedArchitectureSketch.pdf](https://github.com/TC6IDM/Flexx/files/11195741/revisedArchitectureSketch.pdf)
