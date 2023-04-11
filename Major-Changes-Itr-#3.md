@@ -1,6 +1,6 @@
 Here are some of the major changes made for Iteration #3.
 
-Home and Login
+# Home and Login
 
 * Improved error handling: Altered the error handling in the database (e.g., `checkUser`, `checkUsernameExists`, `createLoginButton`, etc.).
 * Add input validation: Implemented input validation for both username and password fields during sign up to ensure users provide valid data (e.g., length, duplicate username, blank fields, etc.).
